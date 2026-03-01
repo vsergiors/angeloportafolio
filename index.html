@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Angelo · VoltiumMC</title>
+<meta name="description" content="Portfolio profesional de Angelo. Gestión avanzada de servidores Minecraft y administración de networks. Fundador de VoltiumMC." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0d1117;
+  --bg-soft:#161b22;
+  --primary:#ff3b3b;
+  --secondary:#2b6cff;
+  --text:#e6edf3;
+  --muted:#8b949e;
+  --border:#21262d;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:Inter,system-ui,Arial,sans-serif;
+  background:linear-gradient(180deg,#0d1117,#111827);
+  color:var(--text);
+  line-height:1.6;
+}
+
+a{color:inherit;text-decoration:none}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:48px 24px;
+}
+
+header{
+  padding:96px 0 72px;
+}
+
+.badge{
+  display:inline-block;
+  padding:6px 12px;
+  border:1px solid var(--border);
+  border-radius:999px;
+  font-size:13px;
+  background:rgba(255,59,59,.1);
+  color:var(--primary);
+}
+
+h1{
+  font-size:clamp(32px,5vw,56px);
+  line-height:1.1;
+  letter-spacing:-0.02em;
+  margin-top:16px;
+}
+
+h1 span{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+p.lead{
+  font-size:18px;
+  color:var(--muted);
+  max-width:720px;
+  margin-top:16px;
+}
+
+.cta{
+  display:flex;
+  gap:16px;
+  margin-top:32px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:14px 20px;
+  border-radius:10px;
+  font-weight:600;
+  font-size:14px;
+  border:1px solid var(--border);
+  background:var(--bg-soft);
+  transition:.2s ease;
+}
+
+.btn.primary{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:#0d1117;
+  border:none;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  opacity:.95;
+}
+
+section{
+  margin-top:96px;
+}
+
+section h2{
+  font-size:32px;
+  margin-bottom:12px;
+}
+
+section > p{
+  color:var(--muted);
+  max-width:720px;
+  margin-bottom:32px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+
+.card{
+  background:linear-gradient(180deg,#161b22,#121820);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:24px;
+  transition:.2s ease;
+}
+
+.card:hover{
+  border-color:var(--primary);
+  transform:translateY(-4px);
+}
+
+.card h3{
+  font-size:18px;
+  margin-bottom:8px;
+}
+
+.card p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.tags{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:16px;
+}
+
+.tag{
+  font-size:12px;
+  padding:4px 8px;
+  border-radius:6px;
+  border:1px solid var(--border);
+  color:var(--muted);
+}
+
+.timeline{
+  display:grid;
+  gap:24px;
+}
+
+.timeline-item{
+  border-left:2px solid var(--border);
+  padding-left:20px;
+}
+
+.timeline-item span{
+  font-size:13px;
+  color:var(--primary);
+  font-weight:600;
+}
+
+footer{
+  margin-top:120px;
+  padding:48px 0 24px;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  font-size:14px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<span class="badge">Founder of VoltiumMC</span>
+<h1>Soy <span>Angelo</span><br>Server Manager & Network Administrator</h1>
+
+<p class="lead">
+Especializado en gestión avanzada de servidores Minecraft. 
+Optimización, seguridad, arquitectura de networks y planificación estratégica.
+Fundador y administrador principal de VoltiumMC.
+</p>
+
+<div class="cta">
+<a href="#contacto" class="btn primary">Contactar</a>
+<a href="#proyectos" class="btn">Proyectos</a>
+</div>
+</header>
+
+<section id="servicios">
+<h2>Servicios</h2>
+<p>Gestión profesional completa de servidores y networks.</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Administración de Servidores</h3>
+<p>Configuración técnica avanzada y mantenimiento continuo.</p>
+<div class="tags">
+<span class="tag">Paper</span>
+<span class="tag">Purpur</span>
+<span class="tag">Velocity</span>
+<span class="tag">Spigot</span>
+</div>
+</div>
+
+<div class="card">
+<h3>Optimización & Seguridad</h3>
+<p>Reducción de lag, mejora de TPS y protección contra exploits.</p>
+<div class="tags">
+<span class="tag">Optimización</span>
+<span class="tag">Seguridad</span>
+<span class="tag">Anti-exploits</span>
+</div>
+</div>
+
+<div class="card">
+<h3>Sistemas Internos</h3>
+<p>Economías balanceadas, permisos estructurados y configuración avanzada de plugins.</p>
+<div class="tags">
+<span class="tag">LuckPerms</span>
+<span class="tag">Economía</span>
+<span class="tag">Integraciones</span>
+</div>
+</div>
+
+<div class="card">
+<h3>Gestión de Staff</h3>
+<p>Estructuración de equipos, jerarquías y planificación del crecimiento del servidor.</p>
+<div class="tags">
+<span class="tag">Organización</span>
+<span class="tag">Roadmap</span>
+<span class="tag">Planificación</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="proyectos">
+<h2>Proyecto Principal</h2>
+
+<div class="timeline">
+<div class="timeline-item">
+<span>VoltiumMC</span>
+<p>Network gestionada y desarrollada desde cero, enfocada en rendimiento, estabilidad y estructura profesional.</p>
+</div>
+</div>
+
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Para colaboraciones o gestión de servidores:</p>
+
+<div class="grid">
+<div class="card">
+<h3>Email</h3>
+<p>angelomcsv@gmail.com</p>
+</div>
+</div>
+
+</section>
+
+<footer>
+<span>© 2026 Angelo</span>
+<span>VoltiumMC Network</span>
+</footer>
+
+</div>
+
+</body>
+</html>
